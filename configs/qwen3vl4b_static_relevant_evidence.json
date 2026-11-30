@@ -1,0 +1,59 @@
+{
+ "arm": "q3_required",
+ "init": "fresh LoRA on Qwen3-VL-4B-Instruct",
+ "base": "Qwen/Qwen3-VL-4B-Instruct",
+ "base_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "data": "data/v2/ablation/rev/required_train.jsonl",
+ "data_sha": "8167e768820a9505ba4ffdb65c0c5f5895b20517ce04e1e001f46db7c6be5f1e",
+ "system_prompt": "You are an expert neuroimaging analyst answering one question about one subject's brain MRI.\n\nYou are given the MRI panel(s), the question, and the quantitative evidence required to answer it, already retrieved. No tools are available in this setting; all evidence is provided at once.\n\nRespond with a single valid JSON object and nothing else:\n  {\"thought\": \"<how the evidence supports this conclusion>\", \"action\": \"FINAL\", \"answer\": \"<your answer>\"}\n\nGuidance:\n- A measurement is a measured quantity, never a judgement. Interpretation is yours.\n- For a question with answer options, \"answer\" must be exactly one of the listed options, verbatim.\n- Do not write any text outside the JSON object.",
+ "lr": 0.0001,
+ "epochs": 2,
+ "grad_accum": 16,
+ "micro_batch": 1,
+ "max_len": 4096,
+ "seed": 20260914,
+ "n_fit": 8981,
+ "n_monitor": 453,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "monitor": "item-disjoint 5% of the TRAIN items (same hash as EVA-Reason); score = final_answer_acc; VAL never loaded",
+ "selection": "best = highest monitor score over checkpoints every 40 steps + final (EVA-Reason protocol)",
+ "test_public_used": false,
+ "val_used": false,
+ "recipe": "identical to eva-reason-abl-raw except system prompt + gold-FINAL target",
+ "steps": 1122,
+ "best_step": 1000,
+ "best_monitor_score": 0.95,
+ "skipped_examples": 0,
+ "adapter_sha": {
+  "adapter_model.safetensors": "d070dc647841782df523bcc104e7850a82642b826c36b47128455c875775689b"
+ },
+ "backbone": "Qwen/Qwen3-VL-4B-Instruct",
+ "backbone_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "rev_arm": "qwen3_required",
+ "eval_every": 40,
+ "trainer": "v2.paper.rev_train.train_direct",
+ "gpu": {
+  "device": "cuda:1",
+  "name": "NVIDIA L40S"
+ },
+ "train_wall_h": 3.09,
+ "deviations": [
+  "backbone Qwen3-VL-4B-Instruct instead of Qwen2.5-VL-3B-Instruct",
+  "transformers 4.57.6 / peft 0.17.1 (qwen3_vl not in 4.51.3); torchvision 0.28.0 (required by the Qwen3-VL processor)"
+ ],
+ "versions": {
+  "torch": "2.13.0+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1"
+ }
+}

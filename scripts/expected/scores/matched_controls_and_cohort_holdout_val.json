@@ -1,0 +1,233 @@
+{
+ "splits": {
+  "val": {
+   "arms": {
+    "qwen_rev_direct": {
+     "accuracy": {
+      "Overall": {
+       "n": 924,
+       "correct": 611,
+       "acc": 66.1,
+       "acc_lenient": 66.1
+      },
+      "L1": {
+       "n": 384,
+       "correct": 176,
+       "acc": 45.8,
+       "acc_lenient": 45.8
+      },
+      "L2": {
+       "n": 315,
+       "correct": 248,
+       "acc": 78.7,
+       "acc_lenient": 78.7
+      },
+      "L3": {
+       "n": 225,
+       "correct": 187,
+       "acc": 83.1,
+       "acc_lenient": 83.1
+      },
+      "Anatomy-L3": {
+       "n": 62,
+       "correct": 51,
+       "acc": 82.3,
+       "acc_lenient": 82.3
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 71,
+       "acc": 76.3,
+       "acc_lenient": 76.3
+      },
+      "Presence-L3": {
+       "n": 70,
+       "correct": 65,
+       "acc": 92.9,
+       "acc_lenient": 92.9
+      }
+     }
+    },
+    "qwen_rev_exh": {
+     "accuracy": {
+      "Overall": {
+       "n": 924,
+       "correct": 905,
+       "acc": 97.9,
+       "acc_lenient": 97.9
+      },
+      "L1": {
+       "n": 384,
+       "correct": 377,
+       "acc": 98.2,
+       "acc_lenient": 98.2
+      },
+      "L2": {
+       "n": 315,
+       "correct": 314,
+       "acc": 99.7,
+       "acc_lenient": 99.7
+      },
+      "L3": {
+       "n": 225,
+       "correct": 214,
+       "acc": 95.1,
+       "acc_lenient": 95.1
+      },
+      "Anatomy-L3": {
+       "n": 62,
+       "correct": 62,
+       "acc": 100.0,
+       "acc_lenient": 100.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 83,
+       "acc": 89.2,
+       "acc_lenient": 89.2
+      },
+      "Presence-L3": {
+       "n": 70,
+       "correct": 69,
+       "acc": 98.6,
+       "acc_lenient": 98.6
+      }
+     }
+    },
+    "qwen_abl_raw": {
+     "accuracy": {
+      "Overall": {
+       "n": 924,
+       "correct": 897,
+       "acc": 97.1,
+       "acc_lenient": 97.1
+      },
+      "L1": {
+       "n": 384,
+       "correct": 381,
+       "acc": 99.2,
+       "acc_lenient": 99.2
+      },
+      "L2": {
+       "n": 315,
+       "correct": 311,
+       "acc": 98.7,
+       "acc_lenient": 98.7
+      },
+      "L3": {
+       "n": 225,
+       "correct": 205,
+       "acc": 91.1,
+       "acc_lenient": 91.1
+      },
+      "Anatomy-L3": {
+       "n": 62,
+       "correct": 60,
+       "acc": 96.8,
+       "acc_lenient": 96.8
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 79,
+       "acc": 84.9,
+       "acc_lenient": 84.9
+      },
+      "Presence-L3": {
+       "n": 70,
+       "correct": 66,
+       "acc": 94.3,
+       "acc_lenient": 94.3
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cohort": {
+     "arm": {
+      "accuracy": {
+       "held-out items (all closed)": {
+        "n": 264,
+        "correct": 258,
+        "acc": 97.7
+       },
+       "held-out L3": {
+        "n": 54,
+        "correct": 49,
+        "acc": 90.7
+       },
+       "held-out Anatomy-L3": {
+        "n": 2,
+        "correct": 2,
+        "acc": 100.0
+       },
+       "held-out Reasoning-L3": {
+        "n": 19,
+        "correct": 19,
+        "acc": 100.0
+       },
+       "held-out Presence-L3": {
+        "n": 33,
+        "correct": 28,
+        "acc": 84.8
+       },
+       "held-out L1": {
+        "n": 110,
+        "correct": 110,
+        "acc": 100.0
+       },
+       "held-out L2": {
+        "n": 100,
+        "correct": 99,
+        "acc": 99.0
+       }
+      }
+     },
+     "eva_reference": {
+      "accuracy": {
+       "held-out items (all closed)": {
+        "n": 264,
+        "correct": 260,
+        "acc": 98.5
+       },
+       "held-out L3": {
+        "n": 54,
+        "correct": 52,
+        "acc": 96.3
+       },
+       "held-out Anatomy-L3": {
+        "n": 2,
+        "correct": 2,
+        "acc": 100.0
+       },
+       "held-out Reasoning-L3": {
+        "n": 19,
+        "correct": 19,
+        "acc": 100.0
+       },
+       "held-out Presence-L3": {
+        "n": 33,
+        "correct": 31,
+        "acc": 93.9
+       },
+       "held-out L1": {
+        "n": 110,
+        "correct": 110,
+        "acc": 100.0
+       },
+       "held-out L2": {
+        "n": 100,
+        "correct": 98,
+        "acc": 98.0
+       },
+       "rest-of-split L3 (non-held-out cohorts)": {
+        "n": 171,
+        "correct": 153,
+        "acc": 89.5
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "splits": {
+  "test_public": {
+   "arms": {
+    "qwen_rev_direct": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 606,
+       "acc": 64.5,
+       "acc_lenient": 64.5
+      },
+      "L1": {
+       "n": 373,
+       "correct": 161,
+       "acc": 43.2,
+       "acc_lenient": 43.2
+      },
+      "L2": {
+       "n": 341,
+       "correct": 260,
+       "acc": 76.2,
+       "acc_lenient": 76.2
+      },
+      "L3": {
+       "n": 225,
+       "correct": 185,
+       "acc": 82.2,
+       "acc_lenient": 82.2
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 49,
+       "acc": 86.0,
+       "acc_lenient": 86.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 68,
+       "acc": 73.1,
+       "acc_lenient": 73.1
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 68,
+       "acc": 90.7,
+       "acc_lenient": 90.7
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": -31.8,
+       "ci95": [
+        -35.1,
+        -28.8
+       ],
+       "arm_only": 18,
+       "eva_only": 317,
+       "mcnemar_p": 0.0
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -55.5,
+       "ci95": [
+        -60.6,
+        -50.4
+       ],
+       "arm_only": 2,
+       "eva_only": 209,
+       "mcnemar_p": 0.0
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": -22.3,
+       "ci95": [
+        -27.0,
+        -17.6
+       ],
+       "arm_only": 3,
+       "eva_only": 79,
+       "mcnemar_p": 0.0
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": -7.1,
+       "ci95": [
+        -12.9,
+        -1.8
+       ],
+       "arm_only": 13,
+       "eva_only": 29,
+       "mcnemar_p": 0.0195
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": -14.0,
+       "ci95": [
+        -22.8,
+        -5.3
+       ],
+       "arm_only": 0,
+       "eva_only": 8,
+       "mcnemar_p": 0.0078
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": -8.6,
+       "ci95": [
+        -19.4,
+        2.2
+       ],
+       "arm_only": 9,
+       "eva_only": 17,
+       "mcnemar_p": 0.1686
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": 0.0,
+       "ci95": [
+        -8.0,
+        8.0
+       ],
+       "arm_only": 4,
+       "eva_only": 4,
+       "mcnemar_p": 1.0
+      }
+     }
+    },
+    "qwen_rev_direct_blank": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 593,
+       "acc": 63.2,
+       "acc_lenient": 63.2
+      },
+      "L1": {
+       "n": 373,
+       "correct": 161,
+       "acc": 43.2,
+       "acc_lenient": 43.2
+      },
+      "L2": {
+       "n": 341,
+       "correct": 251,
+       "acc": 73.6,
+       "acc_lenient": 73.6
+      },
+      "L3": {
+       "n": 225,
+       "correct": 181,
+       "acc": 80.4,
+       "acc_lenient": 80.4
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 50,
+       "acc": 87.7,
+       "acc_lenient": 87.7
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 64,
+       "acc": 68.8,
+       "acc_lenient": 68.8
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 67,
+       "acc": 89.3,
+       "acc_lenient": 89.3
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": -33.2,
+       "ci95": [
+        -36.4,
+        -30.1
+       ],
+       "arm_only": 13,
+       "eva_only": 325,
+       "mcnemar_p": 0.0
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -55.5,
+       "ci95": [
+        -60.6,
+        -50.4
+       ],
+       "arm_only": 3,
+       "eva_only": 210,
+       "mcnemar_p": 0.0
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": -24.9,
+       "ci95": [
+        -29.6,
+        -20.2
+       ],
+       "arm_only": 0,
+       "eva_only": 85,
+       "mcnemar_p": 0.0
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": -8.9,
+       "ci95": [
+        -14.2,
+        -3.6
+       ],
+       "arm_only": 10,
+       "eva_only": 30,
+       "mcnemar_p": 0.0022
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": -12.3,
+       "ci95": [
+        -21.1,
+        -5.3
+       ],
+       "arm_only": 0,
+       "eva_only": 7,
+       "mcnemar_p": 0.0156
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": -12.9,
+       "ci95": [
+        -23.7,
+        -2.2
+       ],
+       "arm_only": 7,
+       "eva_only": 19,
+       "mcnemar_p": 0.029
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": -1.3,
+       "ci95": [
+        -8.0,
+        5.3
+       ],
+       "arm_only": 3,
+       "eva_only": 4,
+       "mcnemar_p": 1.0
+      }
+     }
+    },
+    "qwen_rev_required": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 888,
+       "acc": 94.6,
+       "acc_lenient": 94.6
+      },
+      "L1": {
+       "n": 373,
+       "correct": 364,
+       "acc": 97.6,
+       "acc_lenient": 97.6
+      },
+      "L2": {
+       "n": 341,
+       "correct": 324,
+       "acc": 95.0,
+       "acc_lenient": 95.0
+      },
+      "L3": {
+       "n": 225,
+       "correct": 200,
+       "acc": 88.9,
+       "acc_lenient": 88.9
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 56,
+       "acc": 98.2,
+       "acc_lenient": 98.2
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 70,
+       "acc": 75.3,
+       "acc_lenient": 75.3
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 74,
+       "acc": 98.7,
+       "acc_lenient": 98.7
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": -1.8,
+       "ci95": [
+        -3.4,
+        -0.2
+       ],
+       "arm_only": 21,
+       "eva_only": 38,
+       "mcnemar_p": 0.0363
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -1.1,
+       "ci95": [
+        -2.7,
+        0.5
+       ],
+       "arm_only": 3,
+       "eva_only": 7,
+       "mcnemar_p": 0.3438
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": -3.5,
+       "ci95": [
+        -5.9,
+        -1.2
+       ],
+       "arm_only": 2,
+       "eva_only": 14,
+       "mcnemar_p": 0.0042
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": -0.4,
+       "ci95": [
+        -5.3,
+        4.4
+       ],
+       "arm_only": 16,
+       "eva_only": 17,
+       "mcnemar_p": 1.0
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": -1.8,
+       "ci95": [
+        -5.3,
+        0.0
+       ],
+       "arm_only": 0,
+       "eva_only": 1,
+       "mcnemar_p": 1.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": -6.5,
+       "ci95": [
+        -16.1,
+        4.3
+       ],
+       "arm_only": 10,
+       "eva_only": 16,
+       "mcnemar_p": 0.3269
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": 8.0,
+       "ci95": [
+        2.7,
+        14.7
+       ],
+       "arm_only": 6,
+       "eva_only": 0,
+       "mcnemar_p": 0.0312
+      }
+     }
+    },
+    "qwen_rev_exh": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 917,
+       "acc": 97.7,
+       "acc_lenient": 97.7
+      },
+      "L1": {
+       "n": 373,
+       "correct": 363,
+       "acc": 97.3,
+       "acc_lenient": 97.3
+      },
+      "L2": {
+       "n": 341,
+       "correct": 341,
+       "acc": 100.0,
+       "acc_lenient": 100.0
+      },
+      "L3": {
+       "n": 225,
+       "correct": 213,
+       "acc": 94.7,
+       "acc_lenient": 94.7
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 56,
+       "acc": 98.2,
+       "acc_lenient": 98.2
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 83,
+       "acc": 89.2,
+       "acc_lenient": 89.2
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 74,
+       "acc": 98.7,
+       "acc_lenient": 98.7
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": 1.3,
+       "ci95": [
+        0.0,
+        2.7
+       ],
+       "arm_only": 25,
+       "eva_only": 13,
+       "mcnemar_p": 0.073
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -1.3,
+       "ci95": [
+        -2.7,
+        0.0
+       ],
+       "arm_only": 1,
+       "eva_only": 6,
+       "mcnemar_p": 0.125
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": 1.5,
+       "ci95": [
+        0.3,
+        2.9
+       ],
+       "arm_only": 5,
+       "eva_only": 0,
+       "mcnemar_p": 0.0625
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": 5.3,
+       "ci95": [
+        0.9,
+        9.8
+       ],
+       "arm_only": 19,
+       "eva_only": 7,
+       "mcnemar_p": 0.029
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": -1.8,
+       "ci95": [
+        -5.3,
+        0.0
+       ],
+       "arm_only": 0,
+       "eva_only": 1,
+       "mcnemar_p": 1.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": 7.5,
+       "ci95": [
+        -1.1,
+        17.2
+       ],
+       "arm_only": 13,
+       "eva_only": 6,
+       "mcnemar_p": 0.1671
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": 8.0,
+       "ci95": [
+        2.7,
+        14.7
+       ],
+       "arm_only": 6,
+       "eva_only": 0,
+       "mcnemar_p": 0.0312
+      }
+     }
+    },
+    "qwen_abl_raw_noimg": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 903,
+       "acc": 96.2,
+       "acc_lenient": 96.2
+      },
+      "L1": {
+       "n": 373,
+       "correct": 367,
+       "acc": 98.4,
+       "acc_lenient": 98.4
+      },
+      "L2": {
+       "n": 341,
+       "correct": 335,
+       "acc": 98.2,
+       "acc_lenient": 98.2
+      },
+      "L3": {
+       "n": 225,
+       "correct": 201,
+       "acc": 89.3,
+       "acc_lenient": 89.3
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 57,
+       "acc": 100.0,
+       "acc_lenient": 100.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 75,
+       "acc": 80.6,
+       "acc_lenient": 80.6
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 69,
+       "acc": 92.0,
+       "acc_lenient": 92.0
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": -0.2,
+       "ci95": [
+        -1.1,
+        0.6
+       ],
+       "arm_only": 7,
+       "eva_only": 9,
+       "mcnemar_p": 0.8036
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -0.3,
+       "ci95": [
+        -1.3,
+        0.5
+       ],
+       "arm_only": 1,
+       "eva_only": 2,
+       "mcnemar_p": 1.0
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": -0.3,
+       "ci95": [
+        -1.5,
+        0.6
+       ],
+       "arm_only": 1,
+       "eva_only": 2,
+       "mcnemar_p": 1.0
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": 0.0,
+       "ci95": [
+        -2.7,
+        2.7
+       ],
+       "arm_only": 5,
+       "eva_only": 5,
+       "mcnemar_p": 1.0
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "arm_only": 0,
+       "eva_only": 0,
+       "mcnemar_p": 1.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": -1.1,
+       "ci95": [
+        -7.5,
+        5.4
+       ],
+       "arm_only": 4,
+       "eva_only": 5,
+       "mcnemar_p": 1.0
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": 1.3,
+       "ci95": [
+        0.0,
+        4.0
+       ],
+       "arm_only": 1,
+       "eva_only": 0,
+       "mcnemar_p": 1.0
+      }
+     }
+    },
+    "qwen_abl_raw_shuffle": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 573,
+       "acc": 61.0,
+       "acc_lenient": 61.0
+      },
+      "L1": {
+       "n": 373,
+       "correct": 176,
+       "acc": 47.2,
+       "acc_lenient": 47.2
+      },
+      "L2": {
+       "n": 341,
+       "correct": 240,
+       "acc": 70.4,
+       "acc_lenient": 70.4
+      },
+      "L3": {
+       "n": 225,
+       "correct": 157,
+       "acc": 69.8,
+       "acc_lenient": 69.8
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 46,
+       "acc": 80.7,
+       "acc_lenient": 80.7
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 50,
+       "acc": 53.8,
+       "acc_lenient": 53.8
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 61,
+       "acc": 81.3,
+       "acc_lenient": 81.3
+      }
+     },
+     "paired_vs_eva": {
+      "Overall": {
+       "n": 939,
+       "arm_minus_eva_pp": -35.4,
+       "ci95": [
+        -38.6,
+        -32.3
+       ],
+       "arm_only": 8,
+       "eva_only": 340,
+       "mcnemar_p": 0.0
+      },
+      "L1": {
+       "n": 373,
+       "arm_minus_eva_pp": -51.5,
+       "ci95": [
+        -56.6,
+        -46.4
+       ],
+       "arm_only": 1,
+       "eva_only": 193,
+       "mcnemar_p": 0.0
+      },
+      "L2": {
+       "n": 341,
+       "arm_minus_eva_pp": -28.2,
+       "ci95": [
+        -32.8,
+        -23.5
+       ],
+       "arm_only": 0,
+       "eva_only": 96,
+       "mcnemar_p": 0.0
+      },
+      "L3": {
+       "n": 225,
+       "arm_minus_eva_pp": -19.6,
+       "ci95": [
+        -25.8,
+        -13.3
+       ],
+       "arm_only": 7,
+       "eva_only": 51,
+       "mcnemar_p": 0.0
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "arm_minus_eva_pp": -19.3,
+       "ci95": [
+        -29.8,
+        -8.8
+       ],
+       "arm_only": 0,
+       "eva_only": 11,
+       "mcnemar_p": 0.001
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "arm_minus_eva_pp": -28.0,
+       "ci95": [
+        -39.8,
+        -16.1
+       ],
+       "arm_only": 6,
+       "eva_only": 32,
+       "mcnemar_p": 0.0
+      },
+      "Presence-L3": {
+       "n": 75,
+       "arm_minus_eva_pp": -9.3,
+       "ci95": [
+        -17.3,
+        -2.7
+       ],
+       "arm_only": 1,
+       "eva_only": 8,
+       "mcnemar_p": 0.0391
+      }
+     }
+    },
+    "qwen_abl_raw": {
+     "accuracy": {
+      "Overall": {
+       "n": 939,
+       "correct": 905,
+       "acc": 96.4,
+       "acc_lenient": 96.4
+      },
+      "L1": {
+       "n": 373,
+       "correct": 368,
+       "acc": 98.7,
+       "acc_lenient": 98.7
+      },
+      "L2": {
+       "n": 341,
+       "correct": 336,
+       "acc": 98.5,
+       "acc_lenient": 98.5
+      },
+      "L3": {
+       "n": 225,
+       "correct": 201,
+       "acc": 89.3,
+       "acc_lenient": 89.3
+      },
+      "Anatomy-L3": {
+       "n": 57,
+       "correct": 57,
+       "acc": 100.0,
+       "acc_lenient": 100.0
+      },
+      "Reasoning-L3": {
+       "n": 93,
+       "correct": 76,
+       "acc": 81.7,
+       "acc_lenient": 81.7
+      },
+      "Presence-L3": {
+       "n": 75,
+       "correct": 68,
+       "acc": 90.7,
+       "acc_lenient": 90.7
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cohort": {
+     "arm": {
+      "accuracy": {
+       "held-out items (all closed)": {
+        "n": 271,
+        "correct": 265,
+        "acc": 97.8
+       },
+       "held-out L3": {
+        "n": 62,
+        "correct": 56,
+        "acc": 90.3
+       },
+       "held-out Anatomy-L3": {
+        "n": 9,
+        "correct": 9,
+        "acc": 100.0
+       },
+       "held-out Reasoning-L3": {
+        "n": 19,
+        "correct": 18,
+        "acc": 94.7
+       },
+       "held-out Presence-L3": {
+        "n": 34,
+        "correct": 29,
+        "acc": 85.3
+       },
+       "held-out L1": {
+        "n": 112,
+        "correct": 112,
+        "acc": 100.0
+       },
+       "held-out L2": {
+        "n": 97,
+        "correct": 97,
+        "acc": 100.0
+       }
+      }
+     },
+     "eva_reference": {
+      "accuracy": {
+       "held-out items (all closed)": {
+        "n": 271,
+        "correct": 267,
+        "acc": 98.5
+       },
+       "held-out L3": {
+        "n": 62,
+        "correct": 58,
+        "acc": 93.5
+       },
+       "held-out Anatomy-L3": {
+        "n": 9,
+        "correct": 9,
+        "acc": 100.0
+       },
+       "held-out Reasoning-L3": {
+        "n": 19,
+        "correct": 19,
+        "acc": 100.0
+       },
+       "held-out Presence-L3": {
+        "n": 34,
+        "correct": 30,
+        "acc": 88.2
+       },
+       "held-out L1": {
+        "n": 112,
+        "correct": 112,
+        "acc": 100.0
+       },
+       "held-out L2": {
+        "n": 97,
+        "correct": 97,
+        "acc": 100.0
+       },
+       "rest-of-split L3 (non-held-out cohorts)": {
+        "n": 163,
+        "correct": 143,
+        "acc": 87.7
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

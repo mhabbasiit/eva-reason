@@ -1,0 +1,139 @@
+{
+ "models": {
+  "Claude Sonnet 5": {
+   "families": {
+    "Anatomy": {
+     "n": 57,
+     "zero_shot_correct": 39,
+     "three_shot_correct": 39,
+     "zero_shot_acc": 68.4,
+     "three_shot_acc": 68.4,
+     "delta_pp": 0.0,
+     "gained_3shot_only": 3,
+     "lost_zeroshot_only": 3,
+     "mcnemar_p_exact_two_sided": 1.0
+    },
+    "Reasoning": {
+     "n": 93,
+     "zero_shot_correct": 80,
+     "three_shot_correct": 86,
+     "zero_shot_acc": 86.0,
+     "three_shot_acc": 92.5,
+     "delta_pp": 6.5,
+     "gained_3shot_only": 9,
+     "lost_zeroshot_only": 3,
+     "mcnemar_p_exact_two_sided": 0.146
+    },
+    "Presence": {
+     "n": 75,
+     "zero_shot_correct": 61,
+     "three_shot_correct": 70,
+     "zero_shot_acc": 81.3,
+     "three_shot_acc": 93.3,
+     "delta_pp": 12.0,
+     "gained_3shot_only": 12,
+     "lost_zeroshot_only": 3,
+     "mcnemar_p_exact_two_sided": 0.0352
+    }
+   },
+   "L3_total": {
+    "n": 225,
+    "zero_shot_correct": 180,
+    "three_shot_correct": 195,
+    "zero_shot_acc": 80.0,
+    "three_shot_acc": 86.7,
+    "delta_pp": 6.7
+   }
+  },
+  "Gemini 2.5 Pro": {
+   "families": {
+    "Anatomy": {
+     "n": 57,
+     "zero_shot_correct": 28,
+     "three_shot_correct": 28,
+     "zero_shot_acc": 49.1,
+     "three_shot_acc": 49.1,
+     "delta_pp": 0.0,
+     "gained_3shot_only": 5,
+     "lost_zeroshot_only": 5,
+     "mcnemar_p_exact_two_sided": 1.0
+    },
+    "Reasoning": {
+     "n": 93,
+     "zero_shot_correct": 85,
+     "three_shot_correct": 85,
+     "zero_shot_acc": 91.4,
+     "three_shot_acc": 91.4,
+     "delta_pp": 0.0,
+     "gained_3shot_only": 4,
+     "lost_zeroshot_only": 4,
+     "mcnemar_p_exact_two_sided": 1.0
+    },
+    "Presence": {
+     "n": 75,
+     "zero_shot_correct": 66,
+     "three_shot_correct": 72,
+     "zero_shot_acc": 88.0,
+     "three_shot_acc": 96.0,
+     "delta_pp": 8.0,
+     "gained_3shot_only": 8,
+     "lost_zeroshot_only": 2,
+     "mcnemar_p_exact_two_sided": 0.1094
+    }
+   },
+   "L3_total": {
+    "n": 225,
+    "zero_shot_correct": 179,
+    "three_shot_correct": 185,
+    "zero_shot_acc": 79.6,
+    "three_shot_acc": 82.2,
+    "delta_pp": 2.7
+   }
+  },
+  "GPT-5.5": {
+   "families": {
+    "Anatomy": {
+     "n": 57,
+     "zero_shot_correct": 40,
+     "three_shot_correct": 45,
+     "zero_shot_acc": 70.2,
+     "three_shot_acc": 78.9,
+     "delta_pp": 8.8,
+     "gained_3shot_only": 12,
+     "lost_zeroshot_only": 7,
+     "mcnemar_p_exact_two_sided": 0.3593
+    },
+    "Reasoning": {
+     "n": 93,
+     "zero_shot_correct": 82,
+     "three_shot_correct": 87,
+     "zero_shot_acc": 88.2,
+     "three_shot_acc": 93.5,
+     "delta_pp": 5.4,
+     "gained_3shot_only": 7,
+     "lost_zeroshot_only": 2,
+     "mcnemar_p_exact_two_sided": 0.1797
+    },
+    "Presence": {
+     "n": 75,
+     "zero_shot_correct": 56,
+     "three_shot_correct": 62,
+     "zero_shot_acc": 74.7,
+     "three_shot_acc": 82.7,
+     "delta_pp": 8.0,
+     "gained_3shot_only": 9,
+     "lost_zeroshot_only": 3,
+     "mcnemar_p_exact_two_sided": 0.146
+    }
+   },
+   "L3_total": {
+    "n": 225,
+    "zero_shot_correct": 178,
+    "three_shot_correct": 194,
+    "zero_shot_acc": 79.1,
+    "three_shot_acc": 86.2,
+    "delta_pp": 7.1
+   }
+  }
+ }
+}

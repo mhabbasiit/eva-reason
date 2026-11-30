@@ -1,0 +1,871 @@
+{
+ "cells_n": {
+  "Overall": 939,
+  "L3": 225
+ },
+ "n_subjects": {
+  "Overall": 510,
+  "L3": 162
+ },
+ "items_per_subject_L3": {
+  "mean": 1.39,
+  "max": 5,
+  "n_subjects": 162
+ },
+ "eva_vs_toolon": {
+  "Claude Sonnet 5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 93.6,
+    "delta_pp": 2.8,
+    "discordant_A_only": 43,
+    "discordant_B_only": 17,
+    "item_mcnemar_p_exact": 0.0010657657791434353,
+    "item_boot_ci95": [
+     1.2,
+     4.5
+    ],
+    "subject_boot_ci95": [
+     1.2,
+     4.3
+    ],
+    "subject_signflip_p": 0.000599970001499925,
+    "n_subjects_with_nonzero_diff": 56
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 80.0,
+    "delta_pp": 9.3,
+    "discordant_A_only": 34,
+    "discordant_B_only": 13,
+    "item_mcnemar_p_exact": 0.0030876764615186403,
+    "item_boot_ci95": [
+     3.6,
+     15.1
+    ],
+    "subject_boot_ci95": [
+     3.9,
+     14.8
+    ],
+    "subject_signflip_p": 0.0023498825058747065,
+    "n_subjects_with_nonzero_diff": 43
+   }
+  },
+  "Gemini 2.5 Pro": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 94.2,
+    "delta_pp": 2.1,
+    "discordant_A_only": 40,
+    "discordant_B_only": 20,
+    "item_mcnemar_p_exact": 0.01348929373119186,
+    "item_boot_ci95": [
+     0.5,
+     3.8
+    ],
+    "subject_boot_ci95": [
+     0.7,
+     3.7
+    ],
+    "subject_signflip_p": 0.0095995200239988,
+    "n_subjects_with_nonzero_diff": 51
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 79.6,
+    "delta_pp": 9.8,
+    "discordant_A_only": 36,
+    "discordant_B_only": 14,
+    "item_mcnemar_p_exact": 0.0026021714567221466,
+    "item_boot_ci95": [
+     3.6,
+     15.6
+    ],
+    "subject_boot_ci95": [
+     4.1,
+     15.1
+    ],
+    "subject_signflip_p": 0.0014499275036248187,
+    "n_subjects_with_nonzero_diff": 43
+   }
+  },
+  "GPT-5.5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 94.1,
+    "delta_pp": 2.2,
+    "discordant_A_only": 39,
+    "discordant_B_only": 18,
+    "item_mcnemar_p_exact": 0.007508175534150202,
+    "item_boot_ci95": [
+     0.6,
+     3.8
+    ],
+    "subject_boot_ci95": [
+     0.7,
+     3.8
+    ],
+    "subject_signflip_p": 0.004749762511874406,
+    "n_subjects_with_nonzero_diff": 51
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 79.1,
+    "delta_pp": 10.2,
+    "discordant_A_only": 36,
+    "discordant_B_only": 13,
+    "item_mcnemar_p_exact": 0.001402688503695515,
+    "item_boot_ci95": [
+     4.4,
+     16.0
+    ],
+    "subject_boot_ci95": [
+     4.8,
+     15.9
+    ],
+    "subject_signflip_p": 0.0005499725013749313,
+    "n_subjects_with_nonzero_diff": 43
+   }
+  },
+  "Claude Sonnet 4.6": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 93.0,
+    "delta_pp": 3.4,
+    "discordant_A_only": 49,
+    "discordant_B_only": 17,
+    "item_mcnemar_p_exact": 0.0001014771231679886,
+    "item_boot_ci95": [
+     1.7,
+     5.1
+    ],
+    "subject_boot_ci95": [
+     1.9,
+     5.0
+    ],
+    "subject_signflip_p": 0.00014999250037498125,
+    "n_subjects_with_nonzero_diff": 59
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 75.6,
+    "delta_pp": 13.8,
+    "discordant_A_only": 44,
+    "discordant_B_only": 13,
+    "item_mcnemar_p_exact": 4.710437609395379e-05,
+    "item_boot_ci95": [
+     7.6,
+     20.0
+    ],
+    "subject_boot_ci95": [
+     8.1,
+     19.4
+    ],
+    "subject_signflip_p": 0.000199990000499975,
+    "n_subjects_with_nonzero_diff": 50
+   }
+  },
+  "Claude Opus 5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 75.4,
+    "delta_pp": 21.0,
+    "discordant_A_only": 206,
+    "discordant_B_only": 9,
+    "item_mcnemar_p_exact": 9.062960686912775e-50,
+    "item_boot_ci95": [
+     18.1,
+     23.7
+    ],
+    "subject_boot_ci95": [
+     18.2,
+     23.6
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 153
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 43.1,
+    "delta_pp": 46.2,
+    "discordant_A_only": 110,
+    "discordant_B_only": 6,
+    "item_mcnemar_p_exact": 7.547275303719452e-26,
+    "item_boot_ci95": [
+     39.1,
+     53.8
+    ],
+    "subject_boot_ci95": [
+     38.7,
+     53.1
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 89
+   }
+  },
+  "Gemini 2.5 Flash": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 88.1,
+    "delta_pp": 8.3,
+    "discordant_A_only": 94,
+    "discordant_B_only": 16,
+    "item_mcnemar_p_exact": 1.2897655647164698e-14,
+    "item_boot_ci95": [
+     6.2,
+     10.4
+    ],
+    "subject_boot_ci95": [
+     6.2,
+     10.4
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 92
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 61.8,
+    "delta_pp": 27.6,
+    "discordant_A_only": 75,
+    "discordant_B_only": 13,
+    "item_mcnemar_p_exact": 9.326266045667502e-12,
+    "item_boot_ci95": [
+     20.0,
+     34.7
+    ],
+    "subject_boot_ci95": [
+     20.8,
+     34.6
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 76
+   }
+  },
+  "GPT-4o": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 72.9,
+    "delta_pp": 23.4,
+    "discordant_A_only": 228,
+    "discordant_B_only": 8,
+    "item_mcnemar_p_exact": 3.972062314469613e-57,
+    "item_boot_ci95": [
+     20.7,
+     26.3
+    ],
+    "subject_boot_ci95": [
+     20.8,
+     26.2
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 180
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 24.9,
+    "delta_pp": 64.4,
+    "discordant_A_only": 151,
+    "discordant_B_only": 6,
+    "item_mcnemar_p_exact": 2.1516233539518242e-37,
+    "item_boot_ci95": [
+     57.3,
+     71.1
+    ],
+    "subject_boot_ci95": [
+     57.5,
+     71.1
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 116
+   }
+  },
+  "Llama-4 Maverick": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 73.7,
+    "delta_pp": 22.7,
+    "discordant_A_only": 222,
+    "discordant_B_only": 9,
+    "item_mcnemar_p_exact": 2.661469004156119e-54,
+    "item_boot_ci95": [
+     19.8,
+     25.6
+    ],
+    "subject_boot_ci95": [
+     19.9,
+     25.5
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 171
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 32.4,
+    "delta_pp": 56.9,
+    "discordant_A_only": 132,
+    "discordant_B_only": 4,
+    "item_mcnemar_p_exact": 3.22645350186508e-34,
+    "item_boot_ci95": [
+     49.8,
+     63.6
+    ],
+    "subject_boot_ci95": [
+     50.2,
+     63.3
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 111
+   }
+  },
+  "MedGemma-4B-IT": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 96.4,
+    "acc_B": 42.7,
+    "delta_pp": 53.7,
+    "discordant_A_only": 511,
+    "discordant_B_only": 7,
+    "item_mcnemar_p_exact": 4.50459713281264e-141,
+    "item_boot_ci95": [
+     50.4,
+     57.0
+    ],
+    "subject_boot_ci95": [
+     50.5,
+     56.8
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 346
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 89.3,
+    "acc_B": 31.6,
+    "delta_pp": 57.8,
+    "discordant_A_only": 135,
+    "discordant_B_only": 5,
+    "item_mcnemar_p_exact": 6.209695184944958e-34,
+    "item_boot_ci95": [
+     50.7,
+     64.9
+    ],
+    "subject_boot_ci95": [
+     50.6,
+     64.5
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 110
+   }
+  }
+ },
+ "toolon_vs_tooloff": {
+  "Claude Sonnet 5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 93.6,
+    "acc_B": 54.1,
+    "delta_pp": 39.5,
+    "discordant_A_only": 384,
+    "discordant_B_only": 13,
+    "item_mcnemar_p_exact": 5.137557432197915e-96,
+    "item_boot_ci95": [
+     36.3,
+     42.7
+    ],
+    "subject_boot_ci95": [
+     36.3,
+     42.8
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 278
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 80.0,
+    "acc_B": 43.6,
+    "delta_pp": 36.4,
+    "discordant_A_only": 90,
+    "discordant_B_only": 8,
+    "item_mcnemar_p_exact": 1.0875246615051457e-18,
+    "item_boot_ci95": [
+     29.3,
+     43.6
+    ],
+    "subject_boot_ci95": [
+     29.1,
+     44.1
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 75
+   }
+  },
+  "Gemini 2.5 Pro": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 94.2,
+    "acc_B": 56.1,
+    "delta_pp": 38.1,
+    "discordant_A_only": 377,
+    "discordant_B_only": 19,
+    "item_mcnemar_p_exact": 1.5706143541945108e-87,
+    "item_boot_ci95": [
+     34.7,
+     41.4
+    ],
+    "subject_boot_ci95": [
+     34.7,
+     41.6
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 290
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 79.6,
+    "acc_B": 56.0,
+    "delta_pp": 23.6,
+    "discordant_A_only": 69,
+    "discordant_B_only": 16,
+    "item_mcnemar_p_exact": 5.240266679443081e-09,
+    "item_boot_ci95": [
+     16.4,
+     31.1
+    ],
+    "subject_boot_ci95": [
+     16.1,
+     31.1
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 71
+   }
+  },
+  "GPT-5.5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 94.1,
+    "acc_B": 57.5,
+    "delta_pp": 36.6,
+    "discordant_A_only": 372,
+    "discordant_B_only": 28,
+    "item_mcnemar_p_exact": 7.519708526887915e-78,
+    "item_boot_ci95": [
+     33.1,
+     40.0
+    ],
+    "subject_boot_ci95": [
+     33.1,
+     40.3
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 296
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 79.1,
+    "acc_B": 53.3,
+    "delta_pp": 25.8,
+    "discordant_A_only": 85,
+    "discordant_B_only": 27,
+    "item_mcnemar_p_exact": 3.5803042787073536e-08,
+    "item_boot_ci95": [
+     16.9,
+     34.2
+    ],
+    "subject_boot_ci95": [
+     17.4,
+     34.0
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 94
+   }
+  },
+  "Claude Sonnet 4.6": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 93.0,
+    "acc_B": 51.8,
+    "delta_pp": 41.2,
+    "discordant_A_only": 407,
+    "discordant_B_only": 20,
+    "item_mcnemar_p_exact": 6.444165112012627e-95,
+    "item_boot_ci95": [
+     37.8,
+     44.6
+    ],
+    "subject_boot_ci95": [
+     37.8,
+     44.7
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 296
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 75.6,
+    "acc_B": 55.1,
+    "delta_pp": 20.4,
+    "discordant_A_only": 63,
+    "discordant_B_only": 17,
+    "item_mcnemar_p_exact": 2.2661405044675457e-07,
+    "item_boot_ci95": [
+     13.3,
+     28.0
+    ],
+    "subject_boot_ci95": [
+     13.5,
+     27.5
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 67
+   }
+  },
+  "Claude Opus 5": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 75.4,
+    "acc_B": 51.9,
+    "delta_pp": 23.5,
+    "discordant_A_only": 315,
+    "discordant_B_only": 94,
+    "item_mcnemar_p_exact": 5.697404677187567e-29,
+    "item_boot_ci95": [
+     19.7,
+     27.5
+    ],
+    "subject_boot_ci95": [
+     19.8,
+     27.4
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 258
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 43.1,
+    "acc_B": 53.8,
+    "delta_pp": -10.7,
+    "discordant_A_only": 38,
+    "discordant_B_only": 62,
+    "item_mcnemar_p_exact": 0.020978735677851718,
+    "item_boot_ci95": [
+     -19.1,
+     -1.8
+    ],
+    "subject_boot_ci95": [
+     -18.6,
+     -1.8
+    ],
+    "subject_signflip_p": 0.021798910054497276,
+    "n_subjects_with_nonzero_diff": 77
+   }
+  },
+  "Gemini 2.5 Flash": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 88.1,
+    "acc_B": 57.2,
+    "delta_pp": 30.9,
+    "discordant_A_only": 364,
+    "discordant_B_only": 74,
+    "item_mcnemar_p_exact": 4.522996028421676e-47,
+    "item_boot_ci95": [
+     27.3,
+     34.7
+    ],
+    "subject_boot_ci95": [
+     27.2,
+     34.7
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 287
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 61.8,
+    "acc_B": 56.4,
+    "delta_pp": 5.3,
+    "discordant_A_only": 70,
+    "discordant_B_only": 58,
+    "item_mcnemar_p_exact": 0.33093582894221385,
+    "item_boot_ci95": [
+     -4.4,
+     15.6
+    ],
+    "subject_boot_ci95": [
+     -3.9,
+     14.5
+    ],
+    "subject_signflip_p": 0.29253537323133844,
+    "n_subjects_with_nonzero_diff": 92
+   }
+  },
+  "GPT-4o": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 72.9,
+    "acc_B": 49.6,
+    "delta_pp": 23.3,
+    "discordant_A_only": 315,
+    "discordant_B_only": 96,
+    "item_mcnemar_p_exact": 2.6554094214875437e-28,
+    "item_boot_ci95": [
+     19.4,
+     27.3
+    ],
+    "subject_boot_ci95": [
+     19.4,
+     27.3
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 274
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 24.9,
+    "acc_B": 36.4,
+    "delta_pp": -11.6,
+    "discordant_A_only": 26,
+    "discordant_B_only": 52,
+    "item_mcnemar_p_exact": 0.004334880883507413,
+    "item_boot_ci95": [
+     -19.1,
+     -4.0
+    ],
+    "subject_boot_ci95": [
+     -19.2,
+     -4.2
+    ],
+    "subject_signflip_p": 0.005349732513374331,
+    "n_subjects_with_nonzero_diff": 62
+   }
+  },
+  "Llama-4 Maverick": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 73.7,
+    "acc_B": 46.8,
+    "delta_pp": 26.9,
+    "discordant_A_only": 320,
+    "discordant_B_only": 67,
+    "item_mcnemar_p_exact": 1.2058383909062142e-40,
+    "item_boot_ci95": [
+     23.3,
+     30.8
+    ],
+    "subject_boot_ci95": [
+     23.2,
+     30.8
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 280
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 32.4,
+    "acc_B": 36.9,
+    "delta_pp": -4.4,
+    "discordant_A_only": 24,
+    "discordant_B_only": 34,
+    "item_mcnemar_p_exact": 0.2370471147627195,
+    "item_boot_ci95": [
+     -11.1,
+     1.8
+    ],
+    "subject_boot_ci95": [
+     -11.1,
+     2.2
+    ],
+    "subject_signflip_p": 0.22933853307334634,
+    "n_subjects_with_nonzero_diff": 53
+   }
+  },
+  "MedGemma-4B-IT": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 42.7,
+    "acc_B": 51.9,
+    "delta_pp": -9.2,
+    "discordant_A_only": 146,
+    "discordant_B_only": 232,
+    "item_mcnemar_p_exact": 1.1349979149060068e-05,
+    "item_boot_ci95": [
+     -13.1,
+     -5.1
+    ],
+    "subject_boot_ci95": [
+     -13.2,
+     -5.1
+    ],
+    "subject_signflip_p": 4.999750012499375e-05,
+    "n_subjects_with_nonzero_diff": 265
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 31.6,
+    "acc_B": 40.9,
+    "delta_pp": -9.3,
+    "discordant_A_only": 33,
+    "discordant_B_only": 54,
+    "item_mcnemar_p_exact": 0.0314181102338461,
+    "item_boot_ci95": [
+     -17.3,
+     -1.3
+    ],
+    "subject_boot_ci95": [
+     -17.4,
+     -1.6
+    ],
+    "subject_signflip_p": 0.027898605069746514,
+    "n_subjects_with_nonzero_diff": 77
+   }
+  }
+ },
+ "holm": {
+  "Overall": {
+   "Claude Sonnet 5": {
+    "delta_pp": 2.8,
+    "raw_p": 0.0010657657791434353,
+    "holm_p": 0.003197297337430306
+   },
+   "Gemini 2.5 Pro": {
+    "delta_pp": 2.1,
+    "raw_p": 0.01348929373119186,
+    "holm_p": 0.015016351068300404
+   },
+   "GPT-5.5": {
+    "delta_pp": 2.2,
+    "raw_p": 0.007508175534150202,
+    "holm_p": 0.015016351068300404
+   },
+   "Claude Sonnet 4.6": {
+    "delta_pp": 3.4,
+    "raw_p": 0.0001014771231679886,
+    "holm_p": 0.0004059084926719544
+   },
+   "Claude Opus 5": {
+    "delta_pp": 21.0,
+    "raw_p": 9.062960686912775e-50,
+    "holm_p": 5.437776412147665e-49
+   },
+   "Gemini 2.5 Flash": {
+    "delta_pp": 8.3,
+    "raw_p": 1.2897655647164698e-14,
+    "holm_p": 6.448827823582349e-14
+   },
+   "GPT-4o": {
+    "delta_pp": 23.4,
+    "raw_p": 3.972062314469613e-57,
+    "holm_p": 3.1776498515756906e-56
+   },
+   "Llama-4 Maverick": {
+    "delta_pp": 22.7,
+    "raw_p": 2.661469004156119e-54,
+    "holm_p": 1.8630283029092835e-53
+   },
+   "MedGemma-4B-IT": {
+    "delta_pp": 53.7,
+    "raw_p": 4.50459713281264e-141,
+    "holm_p": 4.054137419531376e-140
+   }
+  },
+  "L3": {
+   "Claude Sonnet 5": {
+    "delta_pp": 9.3,
+    "raw_p": 0.0030876764615186403,
+    "holm_p": 0.005204342913444293
+   },
+   "Gemini 2.5 Pro": {
+    "delta_pp": 9.8,
+    "raw_p": 0.0026021714567221466,
+    "holm_p": 0.005204342913444293
+   },
+   "GPT-5.5": {
+    "delta_pp": 10.2,
+    "raw_p": 0.001402688503695515,
+    "holm_p": 0.004208065511086545
+   },
+   "Claude Sonnet 4.6": {
+    "delta_pp": 13.8,
+    "raw_p": 4.710437609395379e-05,
+    "holm_p": 0.00018841750437581517
+   },
+   "Claude Opus 5": {
+    "delta_pp": 46.2,
+    "raw_p": 7.547275303719452e-26,
+    "holm_p": 4.5283651822316715e-25
+   },
+   "Gemini 2.5 Flash": {
+    "delta_pp": 27.6,
+    "raw_p": 9.326266045667502e-12,
+    "holm_p": 4.663133022833751e-11
+   },
+   "GPT-4o": {
+    "delta_pp": 64.4,
+    "raw_p": 2.1516233539518242e-37,
+    "holm_p": 1.9364610185566418e-36
+   },
+   "Llama-4 Maverick": {
+    "delta_pp": 56.9,
+    "raw_p": 3.22645350186508e-34,
+    "holm_p": 2.581162801492064e-33
+   },
+   "MedGemma-4B-IT": {
+    "delta_pp": 57.8,
+    "raw_p": 6.209695184944958e-34,
+    "holm_p": 4.3467866294614705e-33
+   }
+  }
+ }
+}

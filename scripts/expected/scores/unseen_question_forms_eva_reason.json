@@ -1,0 +1,42 @@
+{
+ "splits": {
+  "test_public": {
+   "U1": {
+    "n": 51,
+    "correct": 25
+   },
+   "U2": {
+    "n": 53,
+    "correct": 41
+   },
+   "U3": {
+    "n": 60,
+    "correct": 51
+   },
+   "All": {
+    "n": 164,
+    "correct": 117
+   },
+   "macro_pct": 70.5
+  },
+  "val": {
+   "U1": {
+    "n": 65,
+    "correct": 26
+   },
+   "U2": {
+    "n": 54,
+    "correct": 42
+   },
+   "U3": {
+    "n": 60,
+    "correct": 58
+   },
+   "All": {
+    "n": 179,
+    "correct": 126
+   },
+   "macro_pct": 71.5
+  }
+ }
+}

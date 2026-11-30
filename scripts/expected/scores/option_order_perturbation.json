@@ -1,0 +1,588 @@
+{
+ "n": 199,
+ "groups": {
+  "All (199)": {
+   "n": 199,
+   "acc": {
+    "EVA-Reason original": 89.4,
+    "EVA-Reason perturbed": 89.9,
+    "Static Relevant-Evidence original": 89.9,
+    "Static Relevant-Evidence perturbed": 89.9
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 0.0,
+     "ci95": [
+      -4.5,
+      4.5
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      10,
+      10
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.5,
+     "ci95": [
+      -4.4,
+      5.4
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      12,
+      11
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      -2.5,
+      2.4
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      3,
+      3
+     ]
+    }
+   }
+  },
+  "anatomy_mcq": {
+   "n": 56,
+   "acc": {
+    "EVA-Reason original": 100.0,
+    "EVA-Reason perturbed": 96.4,
+    "Static Relevant-Evidence original": 98.2,
+    "Static Relevant-Evidence perturbed": 98.2
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": -1.8,
+     "ci95": [
+      -5.4,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": -3.6,
+     "ci95": [
+      -8.9,
+      0.0
+     ],
+     "signflip_p": 0.5,
+     "mcnemar_p": 0.5,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      2
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "presence_mcq": {
+   "n": 64,
+   "acc": {
+    "EVA-Reason original": 89.1,
+    "EVA-Reason perturbed": 93.8,
+    "Static Relevant-Evidence original": 98.4,
+    "Static Relevant-Evidence perturbed": 96.9
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": -3.1,
+     "ci95": [
+      -7.8,
+      0.0
+     ],
+     "signflip_p": 0.5,
+     "mcnemar_p": 0.5,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      2
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 4.7,
+     "ci95": [
+      -1.6,
+      12.5
+     ],
+     "signflip_p": 0.375,
+     "mcnemar_p": 0.375,
+     "holm_p_3": 1.0,
+     "discordant": [
+      4,
+      1
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": -1.6,
+     "ci95": [
+      -4.7,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "reasoning_mcq": {
+   "n": 79,
+   "acc": {
+    "EVA-Reason original": 82.3,
+    "EVA-Reason perturbed": 82.3,
+    "Static Relevant-Evidence original": 77.2,
+    "Static Relevant-Evidence perturbed": 78.5
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 3.8,
+     "ci95": [
+      -6.3,
+      13.9
+     ],
+     "signflip_p": 0.6234188290585471,
+     "mcnemar_p": 0.629058837890625,
+     "holm_p_3": 1.0,
+     "discordant": [
+      10,
+      7
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      -10.1,
+      10.1
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      8,
+      8
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 1.3,
+     "ci95": [
+      -3.8,
+      6.3
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      3,
+      2
+     ]
+    }
+   }
+  },
+  "  presence_mcq/3": {
+   "n": 2,
+   "acc": {
+    "EVA-Reason original": 50.0,
+    "EVA-Reason perturbed": 50.0,
+    "Static Relevant-Evidence original": 50.0,
+    "Static Relevant-Evidence perturbed": 50.0
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "  reasoning_mcq/1": {
+   "n": 70,
+   "acc": {
+    "EVA-Reason original": 80.0,
+    "EVA-Reason perturbed": 80.0,
+    "Static Relevant-Evidence original": 75.7,
+    "Static Relevant-Evidence perturbed": 77.1
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 2.9,
+     "ci95": [
+      -8.6,
+      14.3
+     ],
+     "signflip_p": 0.803619384765625,
+     "mcnemar_p": 0.803619384765625,
+     "holm_p_3": 1.0,
+     "discordant": [
+      9,
+      7
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      -11.4,
+      11.4
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      8,
+      8
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 1.4,
+     "ci95": [
+      -2.9,
+      7.1
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      2,
+      1
+     ]
+    }
+   }
+  },
+  "  presence_mcq/1": {
+   "n": 41,
+   "acc": {
+    "EVA-Reason original": 85.4,
+    "EVA-Reason perturbed": 92.7,
+    "Static Relevant-Evidence original": 100.0,
+    "Static Relevant-Evidence perturbed": 97.6
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": -4.9,
+     "ci95": [
+      -12.2,
+      0.0
+     ],
+     "signflip_p": 0.5,
+     "mcnemar_p": 0.5,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      2
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 7.3,
+     "ci95": [
+      -2.4,
+      17.1
+     ],
+     "signflip_p": 0.375,
+     "mcnemar_p": 0.375,
+     "holm_p_3": 1.0,
+     "discordant": [
+      4,
+      1
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": -2.4,
+     "ci95": [
+      -7.3,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "  presence_mcq/2": {
+   "n": 21,
+   "acc": {
+    "EVA-Reason original": 100.0,
+    "EVA-Reason perturbed": 100.0,
+    "Static Relevant-Evidence original": 100.0,
+    "Static Relevant-Evidence perturbed": 100.0
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "  reasoning_mcq/2": {
+   "n": 9,
+   "acc": {
+    "EVA-Reason original": 100.0,
+    "EVA-Reason perturbed": 100.0,
+    "Static Relevant-Evidence original": 88.9,
+    "Static Relevant-Evidence perturbed": 88.9
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 11.1,
+     "ci95": [
+      0.0,
+      33.3
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      1,
+      0
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      -33.3,
+      33.3
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "  anatomy_mcq/1": {
+   "n": 47,
+   "acc": {
+    "EVA-Reason original": 100.0,
+    "EVA-Reason perturbed": 97.9,
+    "Static Relevant-Evidence original": 100.0,
+    "Static Relevant-Evidence perturbed": 100.0
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": -2.1,
+     "ci95": [
+      -6.4,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": -2.1,
+     "ci95": [
+      -6.4,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "  anatomy_mcq/2": {
+   "n": 9,
+   "acc": {
+    "EVA-Reason original": 100.0,
+    "EVA-Reason perturbed": 88.9,
+    "Static Relevant-Evidence original": 88.9,
+    "Static Relevant-Evidence perturbed": 88.9
+   },
+   "paired": {
+    "EVA − Static (perturbed)": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    },
+    "EVA perturbed − original": {
+     "delta_pp": -11.1,
+     "ci95": [
+      -33.3,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      1
+     ]
+    },
+    "Static perturbed − original": {
+     "delta_pp": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p_3": 1.0,
+     "discordant": [
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

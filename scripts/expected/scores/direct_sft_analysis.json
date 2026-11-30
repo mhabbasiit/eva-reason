@@ -1,0 +1,500 @@
+{
+ "1_eva_vs_direct": {
+  "Overall": {
+   "n_items": 939,
+   "n_subjects": 510,
+   "acc_A": 96.4,
+   "acc_B": 64.5,
+   "delta_pp": 31.8,
+   "discordant_A_only": 317,
+   "discordant_B_only": 18,
+   "item_mcnemar_p_exact": 8.390072574381729e-72,
+   "item_boot_ci95": [
+    28.8,
+    35.1
+   ],
+   "subject_boot_ci95": [
+    28.5,
+    35.4
+   ],
+   "subject_signflip_p": 4.999750012499375e-05,
+   "n_subjects_with_nonzero_diff": 262
+  },
+  "L1": {
+   "n_items": 373,
+   "n_subjects": 314,
+   "acc_A": 98.7,
+   "acc_B": 43.2,
+   "delta_pp": 55.5,
+   "discordant_A_only": 209,
+   "discordant_B_only": 2,
+   "item_mcnemar_p_exact": 1.3592791281242203e-59,
+   "item_boot_ci95": [
+    50.4,
+    60.6
+   ],
+   "subject_boot_ci95": [
+    50.4,
+    60.5
+   ],
+   "subject_signflip_p": 4.999750012499375e-05,
+   "n_subjects_with_nonzero_diff": 193
+  },
+  "L2": {
+   "n_items": 341,
+   "n_subjects": 239,
+   "acc_A": 98.5,
+   "acc_B": 76.2,
+   "delta_pp": 22.3,
+   "discordant_A_only": 79,
+   "discordant_B_only": 3,
+   "item_mcnemar_p_exact": 3.803541892641332e-20,
+   "item_boot_ci95": [
+    17.6,
+    27.0
+   ],
+   "subject_boot_ci95": [
+    17.7,
+    26.6
+   ],
+   "subject_signflip_p": 4.999750012499375e-05,
+   "n_subjects_with_nonzero_diff": 79
+  },
+  "L3": {
+   "n_items": 225,
+   "n_subjects": 162,
+   "acc_A": 89.3,
+   "acc_B": 82.2,
+   "delta_pp": 7.1,
+   "discordant_A_only": 29,
+   "discordant_B_only": 13,
+   "item_mcnemar_p_exact": 0.019520472782460274,
+   "item_boot_ci95": [
+    1.8,
+    12.9
+   ],
+   "subject_boot_ci95": [
+    1.3,
+    13.5
+   ],
+   "subject_signflip_p": 0.02889855507224639,
+   "n_subjects_with_nonzero_diff": 40
+  },
+  "Anatomy-L3": {
+   "n_items": 57,
+   "n_subjects": 57,
+   "acc_A": 100.0,
+   "acc_B": 86.0,
+   "delta_pp": 14.0,
+   "discordant_A_only": 8,
+   "discordant_B_only": 0,
+   "item_mcnemar_p_exact": 0.0078125,
+   "item_boot_ci95": [
+    5.3,
+    22.8
+   ],
+   "subject_boot_ci95": [
+    5.3,
+    22.8
+   ],
+   "subject_signflip_p": 0.0078125,
+   "n_subjects_with_nonzero_diff": 8
+  },
+  "Reasoning-L3": {
+   "n_items": 93,
+   "n_subjects": 91,
+   "acc_A": 81.7,
+   "acc_B": 73.1,
+   "delta_pp": 8.6,
+   "discordant_A_only": 17,
+   "discordant_B_only": 9,
+   "item_mcnemar_p_exact": 0.16863754391670227,
+   "item_boot_ci95": [
+    -2.2,
+    19.4
+   ],
+   "subject_boot_ci95": [
+    -2.1,
+    18.9
+   ],
+   "subject_signflip_p": 0.17149142542872856,
+   "n_subjects_with_nonzero_diff": 26
+  },
+  "Presence-L3": {
+   "n_items": 75,
+   "n_subjects": 70,
+   "acc_A": 90.7,
+   "acc_B": 90.7,
+   "delta_pp": 0.0,
+   "discordant_A_only": 4,
+   "discordant_B_only": 4,
+   "item_mcnemar_p_exact": 1.0,
+   "item_boot_ci95": [
+    -8.0,
+    8.0
+   ],
+   "subject_boot_ci95": [
+    -6.8,
+    7.6
+   ],
+   "subject_signflip_p": 1.0,
+   "n_subjects_with_nonzero_diff": 8
+  }
+ },
+ "2_eva_levels": {
+  "L1": {
+   "correct": 368,
+   "n": 373,
+   "acc": 98.7
+  },
+  "L2": {
+   "correct": 336,
+   "n": 341,
+   "acc": 98.5
+  },
+  "L3": {
+   "correct": 201,
+   "n": 225,
+   "acc": 89.3
+  },
+  "Overall": {
+   "correct": 905,
+   "n": 939,
+   "acc": 96.4
+  }
+ },
+ "3_L1_breakdown": {
+  "direct": {
+   "category": {
+    "Measurement": {
+     "correct": 129,
+     "n": 336,
+     "acc": 38.4
+    },
+    "Presence": {
+     "correct": 23,
+     "n": 25,
+     "acc": 92.0
+    },
+    "Anatomy": {
+     "correct": 8,
+     "n": 9,
+     "acc": 88.9
+    },
+    "Reasoning": {
+     "correct": 1,
+     "n": 3,
+     "acc": 33.3
+    }
+   },
+   "cohort": {
+    "ABCD": {
+     "correct": 41,
+     "n": 112,
+     "acc": 36.6
+    },
+    "HCP-Development": {
+     "correct": 38,
+     "n": 71,
+     "acc": 53.5
+    },
+    "HCP-YA": {
+     "correct": 20,
+     "n": 70,
+     "acc": 28.6
+    },
+    "HCP-Aging": {
+     "correct": 27,
+     "n": 63,
+     "acc": 42.9
+    },
+    "ADNI": {
+     "correct": 35,
+     "n": 57,
+     "acc": 61.4
+    }
+   }
+  },
+  "eva": {
+   "category": {
+    "Measurement": {
+     "correct": 333,
+     "n": 336,
+     "acc": 99.1
+    },
+    "Presence": {
+     "correct": 25,
+     "n": 25,
+     "acc": 100.0
+    },
+    "Anatomy": {
+     "correct": 9,
+     "n": 9,
+     "acc": 100.0
+    },
+    "Reasoning": {
+     "correct": 1,
+     "n": 3,
+     "acc": 33.3
+    }
+   },
+   "cohort": {
+    "ABCD": {
+     "correct": 112,
+     "n": 112,
+     "acc": 100.0
+    },
+    "HCP-Development": {
+     "correct": 71,
+     "n": 71,
+     "acc": 100.0
+    },
+    "HCP-YA": {
+     "correct": 70,
+     "n": 70,
+     "acc": 100.0
+    },
+    "HCP-Aging": {
+     "correct": 63,
+     "n": 63,
+     "acc": 100.0
+    },
+    "ADNI": {
+     "correct": 52,
+     "n": 57,
+     "acc": 91.2
+    }
+   }
+  }
+ },
+ "4_direct_blank": {
+  "cells": {
+   "Overall": {
+    "normal": {
+     "correct": 606,
+     "n": 939,
+     "acc": 64.5
+    },
+    "blank": {
+     "correct": 593,
+     "n": 939,
+     "acc": 63.2
+    }
+   },
+   "L1": {
+    "normal": {
+     "correct": 161,
+     "n": 373,
+     "acc": 43.2
+    },
+    "blank": {
+     "correct": 161,
+     "n": 373,
+     "acc": 43.2
+    }
+   },
+   "L2": {
+    "normal": {
+     "correct": 260,
+     "n": 341,
+     "acc": 76.2
+    },
+    "blank": {
+     "correct": 251,
+     "n": 341,
+     "acc": 73.6
+    }
+   },
+   "L3": {
+    "normal": {
+     "correct": 185,
+     "n": 225,
+     "acc": 82.2
+    },
+    "blank": {
+     "correct": 181,
+     "n": 225,
+     "acc": 80.4
+    }
+   },
+   "Anatomy-L3": {
+    "normal": {
+     "correct": 49,
+     "n": 57,
+     "acc": 86.0
+    },
+    "blank": {
+     "correct": 50,
+     "n": 57,
+     "acc": 87.7
+    }
+   },
+   "Reasoning-L3": {
+    "normal": {
+     "correct": 68,
+     "n": 93,
+     "acc": 73.1
+    },
+    "blank": {
+     "correct": 64,
+     "n": 93,
+     "acc": 68.8
+    }
+   },
+   "Presence-L3": {
+    "normal": {
+     "correct": 68,
+     "n": 75,
+     "acc": 90.7
+    },
+    "blank": {
+     "correct": 67,
+     "n": 75,
+     "acc": 89.3
+    }
+   }
+  },
+  "paired_normal_minus_blank": {
+   "Overall": {
+    "n_items": 939,
+    "n_subjects": 510,
+    "acc_A": 64.5,
+    "acc_B": 63.2,
+    "delta_pp": 1.4,
+    "discordant_A_only": 47,
+    "discordant_B_only": 34,
+    "item_mcnemar_p_exact": 0.1820767469408432,
+    "item_boot_ci95": [
+     -0.5,
+     3.2
+    ],
+    "subject_boot_ci95": [
+     -0.5,
+     3.3
+    ],
+    "subject_signflip_p": 0.2015899205039748,
+    "n_subjects_with_nonzero_diff": 69
+   },
+   "L1": {
+    "n_items": 373,
+    "n_subjects": 314,
+    "acc_A": 43.2,
+    "acc_B": 43.2,
+    "delta_pp": 0.0,
+    "discordant_A_only": 16,
+    "discordant_B_only": 16,
+    "item_mcnemar_p_exact": 1.0,
+    "item_boot_ci95": [
+     -2.9,
+     2.9
+    ],
+    "subject_boot_ci95": [
+     -2.9,
+     2.9
+    ],
+    "subject_signflip_p": 1.0,
+    "n_subjects_with_nonzero_diff": 30
+   },
+   "L2": {
+    "n_items": 341,
+    "n_subjects": 239,
+    "acc_A": 76.2,
+    "acc_B": 73.6,
+    "delta_pp": 2.6,
+    "discordant_A_only": 24,
+    "discordant_B_only": 15,
+    "item_mcnemar_p_exact": 0.19959086691960692,
+    "item_boot_ci95": [
+     -0.9,
+     6.2
+    ],
+    "subject_boot_ci95": [
+     -1.1,
+     6.6
+    ],
+    "subject_signflip_p": 0.23948802559872007,
+    "n_subjects_with_nonzero_diff": 36
+   },
+   "L3": {
+    "n_items": 225,
+    "n_subjects": 162,
+    "acc_A": 82.2,
+    "acc_B": 80.4,
+    "delta_pp": 1.8,
+    "discordant_A_only": 7,
+    "discordant_B_only": 3,
+    "item_mcnemar_p_exact": 0.34375,
+    "item_boot_ci95": [
+     -0.9,
+     4.4
+    ],
+    "subject_boot_ci95": [
+     -0.9,
+     4.7
+    ],
+    "subject_signflip_p": 0.34375,
+    "n_subjects_with_nonzero_diff": 10
+   },
+   "Anatomy-L3": {
+    "n_items": 57,
+    "n_subjects": 57,
+    "acc_A": 86.0,
+    "acc_B": 87.7,
+    "delta_pp": -1.8,
+    "discordant_A_only": 0,
+    "discordant_B_only": 1,
+    "item_mcnemar_p_exact": 1.0,
+    "item_boot_ci95": [
+     -5.3,
+     0.0
+    ],
+    "subject_boot_ci95": [
+     -5.3,
+     0.0
+    ],
+    "subject_signflip_p": 1.0,
+    "n_subjects_with_nonzero_diff": 1
+   },
+   "Reasoning-L3": {
+    "n_items": 93,
+    "n_subjects": 91,
+    "acc_A": 73.1,
+    "acc_B": 68.8,
+    "delta_pp": 4.3,
+    "discordant_A_only": 6,
+    "discordant_B_only": 2,
+    "item_mcnemar_p_exact": 0.2890625,
+    "item_boot_ci95": [
+     -1.1,
+     10.8
+    ],
+    "subject_boot_ci95": [
+     -1.1,
+     10.6
+    ],
+    "subject_signflip_p": 0.2890625,
+    "n_subjects_with_nonzero_diff": 8
+   },
+   "Presence-L3": {
+    "n_items": 75,
+    "n_subjects": 70,
+    "acc_A": 90.7,
+    "acc_B": 89.3,
+    "delta_pp": 1.3,
+    "discordant_A_only": 1,
+    "discordant_B_only": 0,
+    "item_mcnemar_p_exact": 1.0,
+    "item_boot_ci95": [
+     0.0,
+     4.0
+    ],
+    "subject_boot_ci95": [
+     0.0,
+     4.1
+    ],
+    "subject_signflip_p": 1.0,
+    "n_subjects_with_nonzero_diff": 1
+   }
+  }
+ }
+}

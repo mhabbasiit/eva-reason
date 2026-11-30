@@ -1,0 +1,40 @@
+{
+ "arm": "direct",
+ "init": "fresh LoRA on Qwen2.5-VL-3B-Instruct",
+ "base": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "base_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+ "data": "data/v2/ablation/rev/direct_train.jsonl",
+ "data_sha": "e8a558cfc1f45bae5e9cacab0bae7daae0c308f7d98eeb9c8aedb219fd4a55c4",
+ "system_prompt": "You are an expert neuroimaging analyst answering one question about one subject's brain MRI.\n\nAnswer directly from the MRI panel(s) and the question. No measurement tools are available in this setting.\n\nRespond with a single valid JSON object and nothing else:\n  {\"thought\": \"<how the image supports this conclusion>\", \"action\": \"FINAL\", \"answer\": \"<your answer>\"}\n\nGuidance:\n- For a question with answer options, \"answer\" must be exactly one of the listed options, verbatim.\n- Do not write any text outside the JSON object.",
+ "lr": 0.0001,
+ "epochs": 2,
+ "grad_accum": 16,
+ "micro_batch": 1,
+ "max_len": 4096,
+ "seed": 20260914,
+ "n_fit": 8981,
+ "n_monitor": 439,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "monitor": "item-disjoint 5% of the TRAIN items (same hash as EVA-Reason); score = final_answer_acc; VAL never loaded",
+ "selection": "best = highest monitor score over checkpoints every 40 steps + final (EVA-Reason protocol)",
+ "test_public_used": false,
+ "val_used": false,
+ "recipe": "identical to eva-reason-abl-raw except system prompt + gold-FINAL target",
+ "steps": 1122,
+ "best_step": 1080,
+ "best_monitor_score": 0.705,
+ "skipped_examples": 0,
+ "adapter_sha": {
+  "adapter_model.safetensors": "1bdc4db51d9e9b36d8902056fbea7c8849d00b4dfec6ddba0e57eb5239f2ed0a"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "arm": "ABL_RAW",
+ "init": "fresh LoRA on Qwen2.5-VL-3B-Instruct",
+ "data": "data/v2/ablation/raw.jsonl",
+ "data_sha": "68f80cd968f92ea0f3f0fbac5fa0b1bf3a3cd07631fcda4df29b534f1e919b20",
+ "lr": 0.0001,
+ "epochs": 2,
+ "grad_accum": 16,
+ "seed": 20260914,
+ "n_fit": 21249,
+ "n_monitor": 929,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "monitor": "item-disjoint 5% of the pilot mixture; VAL never loaded",
+ "test_public_used": false,
+ "val_used": false,
+ "steps": 2656,
+ "best_step": 2656,
+ "best_monitor_score": 2.243,
+ "skipped_examples": 4,
+ "adapter_sha": {
+  "adapter_model.safetensors": "0e29de5d83859c8421fbf7c6903fd49cfec0f61fc36ac519c5268715f2b3947d"
+ }
+}

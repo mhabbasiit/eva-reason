@@ -1,0 +1,41 @@
+{
+ "arm": "ONESHOT",
+ "protocol": "oneshot-sp-protocol-1",
+ "init": "fresh LoRA on Qwen2.5-VL-3B-Instruct",
+ "data": "data/v2/ablation/rev/oneshot_sp_train.jsonl",
+ "data_sha": "77b4c28209afa031ce4288183ea9d78034f50566c78377a3e9c89e3e93311923",
+ "n_fit": 13234,
+ "n_monitor": 547,
+ "total_steps": 2262,
+ "grid": 40,
+ "gradient_checkpointing": false,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "optimizer": "AdamW",
+ "lr": 0.0001,
+ "weight_decay": "AdamW default 0.01",
+ "micro_batch": 1,
+ "grad_accum": 16,
+ "precision": "bf16",
+ "clip": 1.0,
+ "max_len": 4096,
+ "seed": 20260914,
+ "test_public_used": false,
+ "val_used": false,
+ "steps": 2262,
+ "best_step": 2200,
+ "best_monitor_score": 2.5906,
+ "skipped_examples": 0,
+ "adapter_sha": {
+  "adapter_model.safetensors": "64a059afb3147f6a66e86cf4db7eeb46b37b9c337085f892b09c6425e6d541a9"
+ }
+}

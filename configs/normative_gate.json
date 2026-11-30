@@ -1,0 +1,161 @@
+{
+ "gate": "a (cohort, measure) cell is served only if |median z| <= 0.5, sd in [0.7,1.4] and P(|z|>2) <= 0.20 on the healthy cohort",
+ "allowed": [
+  [
+   "HCP-Aging",
+   "left_Accumbens_volume"
+  ],
+  [
+   "HCP-Aging",
+   "left_Amygdala_volume"
+  ],
+  [
+   "HCP-Aging",
+   "left_Caudate_volume"
+  ],
+  [
+   "HCP-Aging",
+   "left_Hippocampus_volume"
+  ],
+  [
+   "HCP-Aging",
+   "left_LatVentricle_volume"
+  ],
+  [
+   "HCP-Aging",
+   "left_Putamen_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_Amygdala_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_Caudate_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_Hippocampus_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_LatVentricle_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_Pallidum_volume"
+  ],
+  [
+   "HCP-Aging",
+   "right_Putamen_volume"
+  ],
+  [
+   "HCP-Aging",
+   "total_gray_matter_volume"
+  ],
+  [
+   "HCP-Development",
+   "intracranial_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_Accumbens_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_Amygdala_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_Caudate_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_Hippocampus_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_LatVentricle_volume"
+  ],
+  [
+   "HCP-Development",
+   "left_Putamen_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_Accumbens_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_Amygdala_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_Caudate_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_Hippocampus_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_LatVentricle_volume"
+  ],
+  [
+   "HCP-Development",
+   "right_Putamen_volume"
+  ],
+  [
+   "HCP-Development",
+   "total_gray_matter_volume"
+  ]
+ ],
+ "blocked": [
+  [
+   "HCP-Aging",
+   "intracranial_volume",
+   "offset median_z=-0.57"
+  ],
+  [
+   "HCP-Aging",
+   "left_Pallidum_volume",
+   "offset median_z=-0.82"
+  ],
+  [
+   "HCP-Aging",
+   "left_Thalamus_volume",
+   "offset median_z=-2.68; heavy tails 76% beyond |z|>2"
+  ],
+  [
+   "HCP-Aging",
+   "right_Accumbens_volume",
+   "offset median_z=-0.85"
+  ],
+  [
+   "HCP-Aging",
+   "right_Thalamus_volume",
+   "offset median_z=-2.82; heavy tails 78% beyond |z|>2"
+  ],
+  [
+   "HCP-Development",
+   "left_Pallidum_volume",
+   "offset median_z=-1.27; heavy tails 21% beyond |z|>2"
+  ],
+  [
+   "HCP-Development",
+   "left_Thalamus_volume",
+   "offset median_z=-1.97; heavy tails 48% beyond |z|>2"
+  ],
+  [
+   "HCP-Development",
+   "right_Pallidum_volume",
+   "offset median_z=-0.88"
+  ],
+  [
+   "HCP-Development",
+   "right_Thalamus_volume",
+   "offset median_z=-2.19; heavy tails 57% beyond |z|>2"
+  ]
+ ],
+ "source": "results/v2/v2_normative_calibration.json"
+}

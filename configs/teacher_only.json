@@ -1,0 +1,45 @@
+{
+ "arm": "RECIPE1_TEACHER",
+ "init": "fresh LoRA on Qwen2.5-VL-3B-Instruct",
+ "data": "data/v2/ablation/rev/recipe1_teacher.jsonl",
+ "data_sha": "d7dcf70bbcd79fb4d5d2218c66eb6306787d77caa1131f49f381228286737111",
+ "lr": 0.0001,
+ "epochs": 2,
+ "grad_accum": 16,
+ "seed": 20260914,
+ "n_fit": 18097,
+ "n_monitor": 802,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "monitor": "item-disjoint 5% of the pilot mixture; VAL never loaded",
+ "test_public_used": false,
+ "val_used": false,
+ "steps": 2262,
+ "best_step": 1480,
+ "best_monitor_score": 2.384,
+ "skipped_examples": 0,
+ "adapter_sha": {
+  "adapter_model.safetensors": "68dcb1eb04bce6d6a60ffa3f3092bead914447aae08397510e5e9dbc7c637795"
+ },
+ "rev_arm": "recipe1_teacher",
+ "trainer": "v2.paper.rev_train (recipe1_teacher arm; runs v2.train)",
+ "condition": {
+  "sources": [
+   "teacher_raw"
+  ],
+  "n": 18978,
+  "by_source": {
+   "teacher_raw": 18978
+  },
+  "unique_items": 6026
+ }
+}

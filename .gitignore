@@ -1,0 +1,9 @@
+/data/
+/manifests/
+/results/
+/logs/
+/data_release_pending/
+/scores/
+__pycache__/
+*.pyc
+.DS_Store

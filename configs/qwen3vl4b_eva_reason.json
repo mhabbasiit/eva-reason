@@ -1,0 +1,56 @@
+{
+ "arm": "Q3_EVA",
+ "init": "fresh LoRA on Qwen3-VL-4B-Instruct",
+ "data": "data/v2/ablation/raw.jsonl",
+ "data_sha": "68f80cd968f92ea0f3f0fbac5fa0b1bf3a3cd07631fcda4df29b534f1e919b20",
+ "lr": 0.0001,
+ "epochs": 2,
+ "grad_accum": 16,
+ "seed": 20260914,
+ "n_fit": 21249,
+ "n_monitor": 929,
+ "lora": {
+  "r": 32,
+  "alpha": 64,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ]
+ },
+ "monitor": "item-disjoint 5% of the pilot mixture; VAL never loaded",
+ "no_image": false,
+ "test_public_used": false,
+ "val_used": false,
+ "steps": 2656,
+ "best_step": 2400,
+ "best_monitor_score": 2.3129999999999997,
+ "skipped_examples": 0,
+ "adapter_sha": {
+  "adapter_model.safetensors": "8be1fd42ba2bcc038f36eff8d557d7e41314ed59cf2cef75bf1499bece929f63"
+ },
+ "backbone": "Qwen/Qwen3-VL-4B-Instruct",
+ "backbone_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "base": "Qwen/Qwen3-VL-4B-Instruct",
+ "base_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "rev_arm": "qwen3_eva",
+ "eval_every": 200,
+ "trainer": "v2.train (ABL_RAW recipe)",
+ "gpu": {
+  "device": "cuda:0",
+  "name": "NVIDIA L40S"
+ },
+ "train_wall_h": 13.01,
+ "deviations": [
+  "backbone Qwen3-VL-4B-Instruct instead of Qwen2.5-VL-3B-Instruct",
+  "transformers 4.57.6 / peft 0.17.1 (qwen3_vl not in 4.51.3); torchvision 0.28.0 (required by the Qwen3-VL processor)",
+  "auxiliary DAgger / paired / None-repair rows are reused from the Qwen2.5-VL-3B student's states (not regenerated on-policy)"
+ ],
+ "versions": {
+  "torch": "2.13.0+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1"
+ }
+}

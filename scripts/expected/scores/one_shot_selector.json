@@ -1,0 +1,305 @@
+{
+ "groups": {
+  "Overall": {
+   "n": 939,
+   "correct": {
+    "One-Shot": 892,
+    "EVA-Reason": 905,
+    "Teacher-only EVA": 906
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 1.4,
+     "subject_ci95": [
+      0.0,
+      2.8
+     ],
+     "signflip_p": 0.06839658017099146,
+     "mcnemar_p": 0.07245426016254441,
+     "holm_p": 0.12129393530323483,
+     "discordant": [
+      29,
+      16
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 1.5,
+     "subject_ci95": [
+      0.0,
+      2.9
+     ],
+     "signflip_p": 0.060646967651617416,
+     "mcnemar_p": 0.06490864707227217,
+     "holm_p": 0.12129393530323483,
+     "discordant": [
+      32,
+      18
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 95.0,
+    "EVA-Reason": 96.4,
+    "Teacher-only EVA": 96.5
+   }
+  },
+  "L1": {
+   "n": 373,
+   "correct": {
+    "One-Shot": 366,
+    "EVA-Reason": 368,
+    "Teacher-only EVA": 362
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 0.5,
+     "subject_ci95": [
+      -0.5,
+      1.6
+     ],
+     "signflip_p": 0.625,
+     "mcnemar_p": 0.625,
+     "holm_p": 0.625,
+     "discordant": [
+      3,
+      1
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": -1.1,
+     "subject_ci95": [
+      -2.6,
+      0.3
+     ],
+     "signflip_p": 0.2890625,
+     "mcnemar_p": 0.2890625,
+     "holm_p": 0.578125,
+     "discordant": [
+      2,
+      6
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 98.1,
+    "EVA-Reason": 98.7,
+    "Teacher-only EVA": 97.1
+   }
+  },
+  "L2": {
+   "n": 341,
+   "correct": {
+    "One-Shot": 335,
+    "EVA-Reason": 336,
+    "Teacher-only EVA": 338
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 0.3,
+     "subject_ci95": [
+      0.0,
+      0.9
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p": 1.0,
+     "discordant": [
+      1,
+      0
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 0.9,
+     "subject_ci95": [
+      -0.3,
+      2.2
+     ],
+     "signflip_p": 0.375,
+     "mcnemar_p": 0.375,
+     "holm_p": 0.75,
+     "discordant": [
+      4,
+      1
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 98.2,
+    "EVA-Reason": 98.5,
+    "Teacher-only EVA": 99.1
+   }
+  },
+  "L3": {
+   "n": 225,
+   "correct": {
+    "One-Shot": 191,
+    "EVA-Reason": 201,
+    "Teacher-only EVA": 206
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 4.4,
+     "subject_ci95": [
+      -0.9,
+      9.9
+     ],
+     "signflip_p": 0.14669266536673167,
+     "mcnemar_p": 0.1538599441628321,
+     "holm_p": 0.14669266536673167,
+     "discordant": [
+      25,
+      15
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 6.7,
+     "subject_ci95": [
+      1.8,
+      11.6
+     ],
+     "signflip_p": 0.01384930753462327,
+     "mcnemar_p": 0.020073851919732988,
+     "holm_p": 0.02769861506924654,
+     "discordant": [
+      26,
+      11
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 84.9,
+    "EVA-Reason": 89.3,
+    "Teacher-only EVA": 91.6
+   }
+  },
+  "Anatomy (L3)": {
+   "n": 57,
+   "correct": {
+    "One-Shot": 46,
+    "EVA-Reason": 57,
+    "Teacher-only EVA": 52
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 19.3,
+     "subject_ci95": [
+      10.5,
+      29.8
+     ],
+     "signflip_p": 0.0009765625,
+     "mcnemar_p": 0.0009765625,
+     "holm_p": 0.001953125,
+     "discordant": [
+      11,
+      0
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 10.5,
+     "subject_ci95": [
+      -3.5,
+      24.6
+     ],
+     "signflip_p": 0.210113525390625,
+     "mcnemar_p": 0.210113525390625,
+     "holm_p": 0.210113525390625,
+     "discordant": [
+      11,
+      5
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 80.7,
+    "EVA-Reason": 100.0,
+    "Teacher-only EVA": 91.2
+   }
+  },
+  "Reasoning (L3)": {
+   "n": 93,
+   "correct": {
+    "One-Shot": 76,
+    "EVA-Reason": 76,
+    "Teacher-only EVA": 82
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": 0.0,
+     "subject_ci95": [
+      -10.5,
+      10.5
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p": 1.0,
+     "discordant": [
+      12,
+      12
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 6.5,
+     "subject_ci95": [
+      -2.1,
+      15.8
+     ],
+     "signflip_p": 0.2392880355982201,
+     "mcnemar_p": 0.237884521484375,
+     "holm_p": 0.4785760711964402,
+     "discordant": [
+      12,
+      6
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 81.7,
+    "EVA-Reason": 81.7,
+    "Teacher-only EVA": 88.2
+   }
+  },
+  "Presence (L3)": {
+   "n": 75,
+   "correct": {
+    "One-Shot": 69,
+    "EVA-Reason": 68,
+    "Teacher-only EVA": 72
+   },
+   "paired": {
+    "EVA-Reason - One-Shot": {
+     "delta_pp": -1.3,
+     "subject_ci95": [
+      -6.8,
+      4.2
+     ],
+     "signflip_p": 1.0,
+     "mcnemar_p": 1.0,
+     "holm_p": 1.0,
+     "discordant": [
+      2,
+      3
+     ]
+    },
+    "Teacher-only EVA - One-Shot": {
+     "delta_pp": 4.0,
+     "subject_ci95": [
+      0.0,
+      9.2
+     ],
+     "signflip_p": 0.25,
+     "mcnemar_p": 0.25,
+     "holm_p": 0.5,
+     "discordant": [
+      3,
+      0
+     ]
+    }
+   },
+   "accuracy_pct": {
+    "One-Shot": 92.0,
+    "EVA-Reason": 90.7,
+    "Teacher-only EVA": 96.0
+   }
+  }
+ }
+}
