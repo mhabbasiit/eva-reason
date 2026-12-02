@@ -33,13 +33,13 @@ Paths are resolved relative to the repository root (`src/v2/paths.py`).
 The experiments use T1-weighted brain MRI and study tables from five cohorts. We do not
 redistribute any of this data; access is requested from each provider.
 
-| Cohort | Study page | Access |
-|---|---|---|
-| HCP Young Adult (S1200) | https://www.humanconnectome.org/study/hcp-young-adult | ConnectomeDB (open access and Restricted Data) |
-| HCP-Aging (Release 2.0) | https://www.humanconnectome.org/study/hcp-lifespan-aging | NIMH Data Archive, collection 2847 |
-| HCP-Development (Release 2.0) | https://www.humanconnectome.org/study/hcp-lifespan-development | NIMH Data Archive, collection 2846 |
-| ABCD (Release 4.0 tables) | https://abcdstudy.org/ | NIMH Data Archive, collection 2573 |
-| ADNI | https://adni.loni.usc.edu/ | LONI Image and Data Archive |
+| Cohort | Access |
+|---|---|
+| [HCP Young Adult (S1200)](https://www.humanconnectome.org/study/hcp-young-adult) | [ConnectomeDB](https://db.humanconnectome.org/) (open access and Restricted Data) |
+| [HCP-Aging (Release 2.0)](https://www.humanconnectome.org/study/hcp-lifespan-aging) | [NIMH Data Archive](https://nda.nih.gov/), collection 2847 |
+| [HCP-Development (Release 2.0)](https://www.humanconnectome.org/study/hcp-lifespan-development) | [NIMH Data Archive](https://nda.nih.gov/), collection 2846 |
+| [ABCD (Release 4.0 tables)](https://abcdstudy.org/) | [NIMH Data Archive](https://nda.nih.gov/), collection 2573 |
+| [ADNI](https://adni.loni.usc.edu/) | [LONI Image and Data Archive](https://ida.loni.usc.edu/) |
 
 Step 2 of [REPRODUCE.md](REPRODUCE.md) lists the exact releases, tables and folder layout for
 each cohort. Use of each dataset is governed by its own data-use agreement, including the
