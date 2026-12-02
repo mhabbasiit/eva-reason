@@ -6,6 +6,8 @@ Mohammad H. Abbasi, Gustavo Chau Loo Kung, Ehsan Adeli
 
 Stanford Translational AI (STAI) Lab, Department of Psychiatry and Behavioral Sciences, Stanford University
 
+**Project page and video:** https://neuroqa.stanford.edu/evareason
+
 EVA-Reason is a 3B vision-language model that answers brain MRI questions by requesting the
 measurements it needs, one at a time, and deciding after each result what to check next. This
 repository provides the implementation, experiment configurations, and instructions for
