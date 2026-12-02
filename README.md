@@ -1,6 +1,15 @@
 # EVA-Reason
 
-This repository provides the implementation, experiment configurations, and instructions for reproducing the methodology described in the paper.
+**Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning**
+
+Mohammad H. Abbasi, Gustavo Chau Loo Kung, Ehsan Adeli
+
+Stanford Translational AI (STAI) Lab, Department of Psychiatry and Behavioral Sciences, Stanford University
+
+EVA-Reason is a 3B vision-language model that answers brain MRI questions by requesting the
+measurements it needs, one at a time, and deciding after each result what to check next. This
+repository provides the implementation, experiment configurations, and instructions for
+reproducing the paper.
 
 [REPRODUCE.md](REPRODUCE.md) gives two ways to check the work:
 
@@ -16,6 +25,23 @@ This repository provides the implementation, experiment configurations, and inst
     # optional: HF_CACHE_DIR (model cache); LLM_GATEWAY_URL, GCP_PROJECT (API steps only)
 
 Paths are resolved relative to the repository root (`src/v2/paths.py`).
+
+## Data
+
+The experiments use T1-weighted brain MRI and study tables from five cohorts. We do not
+redistribute any of this data; access is requested from each provider.
+
+| Cohort | Study page | Access |
+|---|---|---|
+| HCP Young Adult (S1200) | https://www.humanconnectome.org/study/hcp-young-adult | ConnectomeDB (open access and Restricted Data) |
+| HCP-Aging (Release 2.0) | https://www.humanconnectome.org/study/hcp-lifespan-aging | NIMH Data Archive, collection 2847 |
+| HCP-Development (Release 2.0) | https://www.humanconnectome.org/study/hcp-lifespan-development | NIMH Data Archive, collection 2846 |
+| ABCD (Release 4.0 tables) | https://abcdstudy.org/ | NIMH Data Archive, collection 2573 |
+| ADNI | https://adni.loni.usc.edu/ | LONI Image and Data Archive |
+
+Step 2 of [REPRODUCE.md](REPRODUCE.md) lists the exact releases, tables and folder layout for
+each cohort. Use of each dataset is governed by its own data-use agreement, including the
+acknowledgment text that each provider requires in publications.
 
 ## Code
 
@@ -73,6 +99,15 @@ AdamW, learning rate 1e-4, effective batch 16, two epochs, seed 20260914 and gre
 Within each run, the checkpoint is selected on an item-disjoint 5% monitor slice of TRAIN; VAL
 and test_public are not used. Among the SFT corpus variants, the raw-corpus variant was selected
 on VAL L3 accuracy. Each test_public configuration was evaluated once.
+
+## Citation
+
+    @article{abbasi2026evareason,
+      title  = {EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning},
+      author = {Abbasi, Mohammad H. and Chau Loo Kung, Gustavo and Adeli, Ehsan},
+      year   = {2026},
+      note   = {Preprint}
+    }
 
 ## License
 
