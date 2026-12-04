@@ -12,6 +12,8 @@ https://github.com/user-attachments/assets/0e8c07d8-2e39-41ce-95d6-a56b0072c471
 
 
 
+**Paper:** https://arxiv.org/abs/2612.06066
+
 **Project page and video:** https://neuroqa.stanford.edu/evareason
 
 EVA-Reason is a 3B vision-language model that answers brain MRI questions by requesting the
@@ -113,8 +115,8 @@ on VAL L3 accuracy. Each test_public configuration was evaluated once.
     @article{abbasi2026evareason,
       title  = {EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning},
       author = {Abbasi, Mohammad H. and Chau Loo Kung, Gustavo and Adeli, Ehsan},
-      year   = {2026},
-      note   = {Preprint}
+      journal = {arXiv preprint arXiv:2612.06066},
+      year   = {2026}
     }
 
 ## License
